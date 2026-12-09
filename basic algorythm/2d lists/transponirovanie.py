@@ -26,6 +26,6 @@ for i in range(5):
         print('%5d' % arr[i][j], end = " ")
     print()
 print()
-#print(main_diag(arr))
-#print()
+print(main_diag(arr))
+print()
 print(support_diag(arr))
